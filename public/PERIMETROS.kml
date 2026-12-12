@@ -1,0 +1,740 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ex="http://earth.google.com/kml/ext">
+<Document id="document">
+	<name>PERÍMETROS</name>
+	<open>1</open>
+	<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.7.1327"></atom:link>
+	<StyleMap id="__managed_style_09479DBA3C41DBE428DC">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_09479DBA3C41DBE428DC_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_09479DBA3C41DBE428DC_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_09479DBA3C41DBE428DC_highlight">
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+				<color>00000000</color>
+				<scale>0</scale>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff7f00aa</color>
+				<width>4.6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_09479DBA3C41DBE428DC_normal">
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+				<color>00000000</color>
+				<scale>0</scale>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff7f00aa</color>
+				<width>3.06667</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0ABE5B006541DBE60637">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0ABE5B006541DBE60637_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0ABE5B006541DBE60637_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0ABE5B006541DBE60637_highlight">
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+				<color>00000000</color>
+				<scale>0</scale>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff7f00aa</color>
+				<width>3.5</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0ABE5B006541DBE60637_normal">
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+				<color>00000000</color>
+				<scale>0</scale>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff7f00aa</color>
+				<width>2.33333</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0AED9B8F6341DBE1EE66">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0AED9B8F6341DBE1EE66_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0AED9B8F6341DBE1EE66_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0AED9B8F6341DBE1EE66_highlight">
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+				<color>00000000</color>
+				<scale>0</scale>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff7f00aa</color>
+				<width>2.5</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0AED9B8F6341DBE1EE66_normal">
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+				<color>00000000</color>
+				<scale>0</scale>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff7f00aa</color>
+				<width>1.66667</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0C57B59C9A41DBE28E8F">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#default</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#default0</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_14FF2267B042BD918B8C">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_14FF2267B042BD918B8C_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_14FF2267B042BD918B8C_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_14FF2267B042BD918B8C_highlight">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+				<color>00000000</color>
+				<scale>0</scale>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff7f00aa</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+		</Style>
+		<ex:extension>base64;EgIYAQ</ex:extension>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_14FF2267B042BD918B8C_normal">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+				<color>00000000</color>
+				<scale>0</scale>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff7f00aa</color>
+				<width>2.66667</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+		</Style>
+		<ex:extension>base64;EgIYAQ</ex:extension>
+	</gx:CascadingStyle>
+	<Style id="default">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+			</Icon>
+			<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<LabelStyle>
+			<color>00000000</color>
+			<scale>0</scale>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Test</title>
+<style>html,body{margin:0;padding:0;width:100%;height:100%}card-template{width:356px;min-height:165px}card-template.mobile{width:100vw}div[unresolved].hidden{display:none}div[unresolved]{padding:20px}div[unresolved] h1{font-family:"Google Sans","Roboto","Noto",sans-serif;-webkit-font-smoothing:antialiased;font-size:18px;font-weight:normal;letter-spacing:0;line-height:24px;margin:0;margin-bottom:4px}div[unresolved] h2{font-family:"Roboto","Noto",sans-serif;-webkit-font-smoothing:antialiased;font-size:14px;font-weight:600;line-height:20px;letter-spacing:.25px;color:#5f6368;margin-bottom:20px}div[unresolved] div{font-family:"Roboto","Noto",sans-serif;-webkit-font-smoothing:antialiased;font-size:14px;font-weight:normal;line-height:20px;letter-spacing:.2px}</style>
+<script src="https://earth.google.com/balloon_components/base/1.1.0.0/polyfills/webcomponents-loader.js"></script>
+</head>
+<body>
+<card-template title="$[name|escapeHtml]" snippet="$[snippet|escapeHtml]" description="$[description|escapeHtml]" carousel="$[carousel|escapeHtml]">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:400,300,300italic,400italic,500,500italic,700,700italic">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Mono:400,700">
+<div unresolved class="hidden">
+<h1>$[name]</h1>
+<h2>$[snippet]</h2>
+<div>$[description]</div>
+</div>
+<script src="https://earth.google.com/balloon_components/base/1.1.0.0/failsafe_bin.js"></script>
+</card-template>
+<script src="https://earth.google.com/balloon_components/base/1.1.0.0/card_template.js"></script>
+</body>
+</html>]]></text>
+		</BalloonStyle>
+		<ListStyle>
+		</ListStyle>
+		<LineStyle>
+			<color>ff7f00aa</color>
+			<width>2</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>0000ff00</color>
+		</PolyStyle>
+	</Style>
+	<Style id="default0">
+		<IconStyle>
+			<scale>1.2</scale>
+			<heading>0</heading>
+			<Icon>
+				<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+			</Icon>
+			<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<LabelStyle>
+			<color>00000000</color>
+			<scale>0</scale>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+		</LabelStyle>
+		<BalloonStyle>
+			<text><![CDATA[<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Test</title>
+<style>html,body{margin:0;padding:0;width:100%;height:100%}card-template{width:356px;min-height:165px}card-template.mobile{width:100vw}div[unresolved].hidden{display:none}div[unresolved]{padding:20px}div[unresolved] h1{font-family:"Google Sans","Roboto","Noto",sans-serif;-webkit-font-smoothing:antialiased;font-size:18px;font-weight:normal;letter-spacing:0;line-height:24px;margin:0;margin-bottom:4px}div[unresolved] h2{font-family:"Roboto","Noto",sans-serif;-webkit-font-smoothing:antialiased;font-size:14px;font-weight:600;line-height:20px;letter-spacing:.25px;color:#5f6368;margin-bottom:20px}div[unresolved] div{font-family:"Roboto","Noto",sans-serif;-webkit-font-smoothing:antialiased;font-size:14px;font-weight:normal;line-height:20px;letter-spacing:.2px}</style>
+<script src="https://earth.google.com/balloon_components/base/1.1.0.0/polyfills/webcomponents-loader.js"></script>
+</head>
+<body>
+<card-template title="$[name|escapeHtml]" snippet="$[snippet|escapeHtml]" description="$[description|escapeHtml]" carousel="$[carousel|escapeHtml]">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:400,300,300italic,400italic,500,500italic,700,700italic">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Mono:400,700">
+<div unresolved class="hidden">
+<h1>$[name]</h1>
+<h2>$[snippet]</h2>
+<div>$[description]</div>
+</div>
+<script src="https://earth.google.com/balloon_components/base/1.1.0.0/failsafe_bin.js"></script>
+</card-template>
+<script src="https://earth.google.com/balloon_components/base/1.1.0.0/card_template.js"></script>
+</body>
+</html>]]></text>
+		</BalloonStyle>
+		<ListStyle>
+		</ListStyle>
+		<LineStyle>
+			<color>ff7f00aa</color>
+			<width>3</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>0000ff00</color>
+		</PolyStyle>
+	</Style>
+	<StyleMap id="msn_icon?color=1976d2&amp;id=2000&amp;scale=4">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_icon?color=1976d2&amp;id=2000&amp;scale=4</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_icon?color=1976d2&amp;id=2000&amp;scale=4</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sh_icon?color=1976d2&amp;id=2000&amp;scale=4">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+			</Icon>
+			<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>00000000</color>
+			<scale>0</scale>
+		</LabelStyle>
+		<BalloonStyle>
+		</BalloonStyle>
+		<ListStyle>
+		</ListStyle>
+		<LineStyle>
+			<color>ff7f00aa</color>
+			<width>3</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>0000ff00</color>
+		</PolyStyle>
+		<gx:IconStackStyle>
+		</gx:IconStackStyle>
+	</Style>
+	<Style id="sn_icon?color=1976d2&amp;id=2000&amp;scale=4">
+		<IconStyle>
+			<Icon>
+				<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+			</Icon>
+			<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<LabelStyle>
+			<color>00000000</color>
+			<scale>0</scale>
+		</LabelStyle>
+		<BalloonStyle>
+		</BalloonStyle>
+		<ListStyle>
+		</ListStyle>
+		<LineStyle>
+			<color>ff7f00aa</color>
+			<width>2</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>0000ff00</color>
+		</PolyStyle>
+		<gx:IconStackStyle>
+		</gx:IconStackStyle>
+	</Style>
+	<Placemark id="5E1062CAB5000002">
+		<name>B1-b</name>
+		<open>1</open>
+		<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>B1-b</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Id</td>
+
+<td>0</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>B1-b</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>]]></description>
+		<styleUrl>#__managed_style_14FF2267B042BD918B8C</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-79.96157222528608,-6.044041834761534,0 -79.94868999335037,-6.055786773842207,0 -79.94742245185498,-6.053942100794828,0 -79.94797082342339,-6.052183253686105,0 -79.94692151536508,-6.050493262061463,0 -79.94529050491074,-6.051136379341692,0 -79.9455671145051,-6.053398907956122,0 -79.94728240143402,-6.054057590799255,0 -79.94859821541147,-6.055989323478906,0 -79.94928267642882,-6.066712010691766,0 -79.93203808004479,-6.070417584176791,0 -79.92875152274398,-6.070413338913375,0 -79.92731315979108,-6.07010039372513,0 -79.93515249688846,-6.043990879412049,0 -79.96157222528608,-6.044041834761534,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="03754DE93F41DBE6062B">
+		<name>C5</name>
+		<description><![CDATA[<table style="font-family: Arial, Verdana, Times; font-size: 12px; text-align: left; width: 100%; border-collapse: collapse; padding: 3px;"><tbody><tr style="text-align: center; font-weight: bold; background: rgb(156, 188, 226);"><td>C5<br></td></tr><tr><td><table style="font-family: Arial, Verdana, Times; font-size: 12px; text-align: left; width: 100%; border-spacing: 0px; padding: 3px;"><tbody><tr><td>Id<br></td><td>0<br></td></tr><tr bgcolor="#D4E4F3"><td>Nombre<br></td><td>C5<br></td></tr></tbody></table></td></tr></tbody></table>]]></description>
+		<styleUrl>#__managed_style_0ABE5B006541DBE60637</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-80.00503524209108,-6.20753148466227,0 -79.99163601162441,-6.202419325590781,0 -79.99175247200198,-6.140818626774968,0 -80.00515038785178,-6.14585686800488,0 -80.00503524209108,-6.20753148466227,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="08DB44820941DBE1EE2E">
+		<name>C6</name>
+		<styleUrl>#__managed_style_0AED9B8F6341DBE1EE66</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-79.99157306675878,-6.202385990728548,0 -79.97818464175826,-6.197285577075225,0 -79.97830679353019,-6.13578504175931,0 -79.97973606482724,-6.13627918184546,0 -79.9796876693764,-6.136427130371447,0 -79.9784926862754,-6.136029719883539,0 -79.97835861421463,-6.15188092396652,0 -79.98282059322891,-6.153461946366947,0 -79.98279593330102,-6.158172457928223,0 -79.99160001573115,-6.161524236819647,0 -79.99157306675878,-6.202385990728548,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="00F52F4F2C41DBE3F92E">
+		<name>A9</name>
+		<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>A9</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Id</td>
+
+<td>0</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>A9</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>]]></description>
+		<styleUrl>#__managed_style_0AED9B8F6341DBE1EE66</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-79.99267458684245,-6.057389367672765,0 -79.97570795854425,-6.061036752486515,0 -79.97170060414975,-6.050479934536324,0 -79.9701564907986,-6.042622272458734,0 -79.97446710662943,-6.038685657257719,0 -79.9830397720217,-6.020805069208893,0 -79.9975791415191,-6.023134174436184,0 -80.0018145732143,-6.022419872690605,0 -80.00062524807704,-6.027842553119714,0 -79.99267458684245,-6.057389367672765,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0495F9D73741DBE428C3">
+		<name>B2-b</name>
+		<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>B2-b</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Id</td>
+
+<td>0</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>B2-b</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>]]></description>
+		<styleUrl>#__managed_style_09479DBA3C41DBE428DC</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-79.96236140841232,-6.063905493341774,0 -79.94947347754982,-6.066675303518406,0 -79.94877356838289,-6.055710662780891,0 -79.96155851141684,-6.044067090707573,0 -79.96236140841232,-6.063905493341774,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="070ABABBC941DBE8398E">
+		<name>B2-a</name>
+		<description><![CDATA[<html xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+
+<head>
+
+<META http-equiv="Content-Type" content="text/html">
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="margin:0px 0px 0px 0px;overflow:auto;background:#FFFFFF;">
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-collapse:collapse;padding:3px 3px 3px 3px">
+
+<tr style="text-align:center;font-weight:bold;background:#9CBCE2">
+
+<td>B2-a</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<table style="font-family:Arial,Verdana,Times;font-size:12px;text-align:left;width:100%;border-spacing:0px; padding:3px 3px 3px 3px">
+
+<tr>
+
+<td>Id</td>
+
+<td>0</td>
+
+</tr>
+
+<tr bgcolor="#D4E4F3">
+
+<td>Nombre</td>
+
+<td>B2-a</td>
+
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</body><script type="text/javascript">
+
+				function changeImage(attElement, nameElement) {
+
+				document.getElementById('imageAttachment').src = attElement;
+
+				document.getElementById('imageName').innerHTML = nameElement;}
+
+			</script></html>]]></description>
+		<styleUrl>#__managed_style_09479DBA3C41DBE428DC</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-79.97552922608809,-6.061075172895684,0 -79.96236140841232,-6.063905493341774,0 -79.96155851141684,-6.044067090707573,0 -79.96500103681316,-6.040931744371306,0 -79.96818388665908,-6.040937774901475,0 -79.96861555076977,-6.04517858093277,0 -79.97002086463988,-6.049785761790671,0 -79.97147132407484,-6.050385181252357,0 -79.97552922608809,-6.061075172895684,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="03B67DD39441DBE28E58">
+		<name>Lote Centro</name>
+		<snippet></snippet>
+		<description><![CDATA[<table style="font-family: Arial, Verdana, Times; font-size: 12px; text-align: left; width: 100%; border-collapse: collapse; padding: 3px;"><tbody><tr style="text-align: center; font-weight: bold; background: rgb(156, 188, 226);"><td><br></td></tr><tr><td><table style="font-family: Arial, Verdana, Times; font-size: 12px; text-align: left; width: 100%; border-spacing: 0px; padding: 3px;"><tbody><tr><td><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">DEFENSOR</font></font><br></td><td><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">5</font></font><br></td></tr><tr bgcolor="#D4E4F3"><td><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">DEFENSOR_</font></font><br></td><td><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">0</font></font><br></td></tr><tr><td><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Capa</font></font><br></td><td><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">1.2. Arena Verde</font></font><br></td></tr></tbody></table></td></tr></tbody></table>]]></description>
+		<styleUrl>#__managed_style_0C57B59C9A41DBE28E8F</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-80.01499957601428,-6.397716364851327,0 -80.00839021893665,-6.47141685951598,0 -80.00736096500063,-6.470718427315295,0 -79.99731333097073,-6.456255819173161,0 -79.99479253218168,-6.455246892418534,0 -79.98720018726269,-6.453676179922359,0 -79.98762043342568,-6.451506293914652,0 -79.98938959470361,-6.444506341007071,0 -79.99566757927946,-6.447099349326392,0 -79.99640827763282,-6.440859965109015,0 -79.9962325615777,-6.426442367953013,0 -79.94990747433087,-6.423889399410692,0 -79.94761892418668,-6.420099416955277,0 -79.94921252770521,-6.414870453249634,0 -79.95092707371346,-6.412070143321283,0 -79.95029347835941,-6.387334803426121,0 -79.95549256694316,-6.3866110399779,0 -80.00530178685318,-6.379659532565384,0 -80.0038229561315,-6.396220665894151,0 -80.01499957601428,-6.397716364851327,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="0DC64DC92C41DBE2DB99">
+		<name>Lote Norte</name>
+		<snippet></snippet>
+		<description><![CDATA[<table style="font-family: Arial, Verdana, Times; font-size: 12px; text-align: left; width: 100%; border-collapse: collapse; padding: 3px;"><tbody><tr style="text-align: center; font-weight: bold; background: rgb(156, 188, 226);"><td><br></td></tr><tr><td><table style="font-family: Arial, Verdana, Times; font-size: 12px; text-align: left; width: 100%; border-spacing: 0px; padding: 3px;"><tbody><tr><td><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">DEFENSOR</font></font><br></td><td><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">4</font></font><br></td></tr><tr bgcolor="#D4E4F3"><td><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">DEFENSOR_</font></font><br></td><td><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">0</font></font><br></td></tr><tr><td><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Capa</font></font><br></td><td><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">1.2. Arena Verde</font></font><br></td></tr></tbody></table></td></tr></tbody></table>]]></description>
+		<styleUrl>#msn_icon?color=1976d2&amp;id=2000&amp;scale=4</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						-79.87441923226635,-6.222035892660204,0 -79.93968491143337,-6.194219864571698,0 -79.94009701766005,-6.194457569622463,0 -79.94033156514944,-6.194723319329825,0 -79.94089057282173,-6.195079439747652,0 -79.94133121787686,-6.195463998910852,0 -79.94191987292058,-6.195820358547566,0 -79.94221463297754,-6.195939882990859,0 -79.94265495104972,-6.196353835174028,0 -79.94321255867611,-6.196915266529334,0 -79.94365368512464,-6.197241211680457,0 -79.94405608539211,-6.197771765615323,0 -79.94429816812404,-6.198067194076144,0 -79.94464702641409,-6.198891050880296,0 -79.94490987588397,-6.199332957687089,0 -79.94555513745854,-6.200041629511857,0 -79.94593528214295,-6.200631017867432,0 -79.94625670730562,-6.201161227110801,0 -79.94640402431827,-6.201573144766471,0 -79.94666139603095,-6.202454795089555,0 -79.94677782151464,-6.20271958638866,0 -79.94700557576836,-6.203953018622593,0 -79.94712051142542,-6.20442312008532,0 -79.94735202277607,-6.205128709949428,0 -79.94752418808862,-6.205863122344154,0 -79.94752066902434,-6.206361661143942,0 -79.94763435312618,-6.207007773706914,0 -79.94775048250429,-6.20733126303754,0 -79.94803797460789,-6.208477171335193,0 -79.9483538816425,-6.209149007449187,0 -79.94862076946102,-6.209654505352568,0 -79.94906104489866,-6.210097758762181,0 -79.94964697794535,-6.210835435620793,0 -79.95019678493448,-6.211056765653494,0 -79.95076763487148,-6.211195829612095,0 -79.95118038623778,-6.211345614238971,0 -79.95106543898375,-6.233246629406421,0 -79.93467793870789,-6.23321380185231,0 -79.9349328127936,-6.238965676703248,0 -79.91929886294612,-6.22223765340264,0 -79.89550284683266,-6.244501466163087,0 -79.87441923226635,-6.222035892660204,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+</Document>
+</kml>

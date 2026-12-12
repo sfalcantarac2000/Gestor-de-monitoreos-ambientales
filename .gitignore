@@ -1,0 +1,19 @@
+# Dependencias
+node_modules/
+
+# Compilación de Next.js
+.next/
+out/
+build/
+
+# Variables de entorno locales (NUNCA subir claves reales a GitHub)
+.env
+.env.local
+.env.*.local
+
+# Logs y archivos del sistema
+npm-debug.log*
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+next-env.d.ts
