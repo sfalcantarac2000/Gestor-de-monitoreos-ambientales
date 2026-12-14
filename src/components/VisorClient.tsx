@@ -8,7 +8,14 @@ import { ReportPanel } from "@/components/ReportPanel";
 import { fetchKmlPolygons } from "@/lib/kml";
 import { fetchAllMonitoreos } from "@/lib/monitoreoService";
 import { isSupabaseConfigured } from "@/lib/supabase";
+import type { SessionUser } from "@/lib/auth";
 import type { KmlPolygon, MonitoreoRecord, SelectedStation } from "@/types/monitoreo";
+
+interface VisorClientProps {
+  user?: SessionUser | null;
+  onLogout?: () => void;
+  isLoggingOut?: boolean;
+}
 
 const MapView = dynamic(() => import("@/components/MapView"), {
   ssr: false,
@@ -19,7 +26,11 @@ const MapView = dynamic(() => import("@/components/MapView"), {
   ),
 });
 
-export function VisorClient() {
+export function VisorClient({
+  user,
+  onLogout,
+  isLoggingOut = false,
+}: VisorClientProps) {
   const [records, setRecords] = useState<MonitoreoRecord[]>([]);
   const [polygons, setPolygons] = useState<KmlPolygon[]>([]);
   const [status, setStatus] = useState<"loading" | "connected" | "unconfigured" | "error">("loading");
@@ -215,6 +226,9 @@ export function VisorClient() {
         recordCount={records.length}
         onRefresh={loadData}
         isRefreshing={isRefreshing}
+        user={user}
+        onLogout={onLogout}
+        isLoggingOut={isLoggingOut}
       />
 
       <FilterBar
