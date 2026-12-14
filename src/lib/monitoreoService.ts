@@ -59,39 +59,49 @@ function mapRawRow(raw: Record<string, unknown>, fallbackId: number): MonitoreoR
   const idRaw = Number(pick(r, ["id"]));
   const id = Number.isFinite(idRaw) && idRaw > 0 ? idRaw : fallbackId;
 
-  const lote = cleanCell(pick(r, ["lote"]));
-  let matriz = cleanCell(pick(r, ["matriz"]));
+  const lote = cleanCell(pick(r, ["lote", "lot"]));
+  let matriz = cleanCell(pick(r, ["matriz", "matrix"]));
   if (matriz.toLowerCase() === "agua superficial") {
     matriz = "Agua Superficial";
   }
 
-  const punto = cleanCell(pick(r, ["punto"]));
+  const punto = cleanCell(pick(r, ["punto", "point"]));
 
-  const esteNum = Number(String(pick(r, ["coordenada_este", "este"]) ?? "").replace(",", "."));
-  const norteNum = Number(String(pick(r, ["coordenada_norte", "norte"]) ?? "").replace(",", "."));
+  const esteNum = Number(
+    String(pick(r, ["coordenada_este", "este", "east_coordinate", "east"]) ?? "").replace(",", ".")
+  );
+  const norteNum = Number(
+    String(
+      pick(r, ["coordenada_norte", "norte", "north_coordinate", "west_coordinate", "north"]) ?? ""
+    ).replace(",", ".")
+  );
   const este = Number.isFinite(esteNum) && esteNum !== 0 ? esteNum : null;
   const norte = Number.isFinite(norteNum) && norteNum !== 0 ? norteNum : null;
   const { lat, lon } = toLatLon(este, norte);
 
-  const rawParam = cleanCell(pick(r, ["parametro"]));
+  const rawParam = cleanCell(pick(r, ["parametro", "parameter"]));
   const parametro = rawParam
     .replace(/(\w)[\r\n]+(\w)/g, "$1-$2")
     .replace(/\s+/g, " ")
     .trim();
 
-  const unidad = cleanCell(pick(r, ["unidad"]));
-  const estandarTextual = cleanCell(pick(r, ["estandar_textual"]));
-  const estandarLogico = cleanCell(pick(r, ["estandar_logico"]));
-  const estandarNumerico = cleanCell(pick(r, ["estandar_numerico", "estandar"]));
+  const unidad = cleanCell(pick(r, ["unidad", "unit"]));
+  const estandarTextual = cleanCell(pick(r, ["estandar_textual", "textual_standard"]));
+  const estandarLogico = cleanCell(pick(r, ["estandar_logico", "logical_standard"]));
+  const estandarNumerico = cleanCell(
+    pick(r, ["estandar_numerico", "estandar", "numerical_standard", "numeric_standard"])
+  );
 
-  const frecuencia = cleanCell(pick(r, ["frecuencia"]));
-  const anio = cleanCell(pick(r, ["anio", "ano"]));
-  const periodo = cleanCell(pick(r, ["periodo"]));
-  const dia = cleanCell(pick(r, ["periodo_dia", "dia"]));
+  const frecuencia = cleanCell(pick(r, ["frecuencia", "frecuency", "frequency"]));
+  const anio = cleanCell(pick(r, ["anio", "ano", "year"]));
+  const periodo = cleanCell(pick(r, ["periodo", "period"]));
+  const dia = cleanCell(pick(r, ["periodo_dia", "dia", "period_day"]));
 
-  const valorTextual = cleanCell(pick(r, ["valor_textual", "valo_textual"]));
-  const valorLogico = cleanCell(pick(r, ["valor_logico"]));
-  const valorNumerico = cleanCell(pick(r, ["valor_numerico", "valor"]));
+  const valorTextual = cleanCell(pick(r, ["valor_textual", "valo_textual", "textual_value"]));
+  const valorLogico = cleanCell(pick(r, ["valor_logico", "logical_value"]));
+  const valorNumerico = cleanCell(
+    pick(r, ["valor_numerico", "valor", "numerical_value", "numeric_value"])
+  );
 
   const estandarDisplay = formatEstandar(estandarTextual, estandarLogico, estandarNumerico);
   const valorDisplay = formatValor(valorTextual, valorLogico, valorNumerico);

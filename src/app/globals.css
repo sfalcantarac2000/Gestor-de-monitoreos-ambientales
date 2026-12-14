@@ -4,8 +4,8 @@
 @import "leaflet.markercluster/dist/MarkerCluster.Default.css";
 
 @theme inline {
-  --font-sans: var(--font-sans), "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-mono: var(--font-mono), "Roboto Mono", Consolas, monospace;
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", Roboto, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "Roboto Mono", Consolas, monospace;
 }
 
 /* Etiqueta flotante de marcador en Leaflet */
